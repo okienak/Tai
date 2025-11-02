@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteKeep — Simpan Catatan Sekali untuk Selamanya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📝 NoteKeep</h1>
+    <p class="subtitle">Simpan catatanmu sekali, tidak bisa diubah — selamanya.</p>
+
+    <div id="new-note">
+      <textarea id="note-input" placeholder="Tulis catatanmu di sini..."></textarea>
+      <button id="save-btn">Simpan Catatan</button>
+    </div>
+
+    <div id="saved-note" class="hidden">
+      <h2>Catatan Tersimpan</h2>
+      <p id="note-display"></p>
+      <div class="share">
+        <p>Bagikan tautan ini:</p>
+        <input id="share-link" readonly>
+        <button id="copy-btn">📋 Salin</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2025 NoteKeep. Dibuat dengan ❤️ oleh Okienak.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
